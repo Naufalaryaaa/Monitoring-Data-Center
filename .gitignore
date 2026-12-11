@@ -1,0 +1,5 @@
+.superpowers/
+.env
+data-center-monitor-backend/.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+.env
+*.exe
+sql_files/*.sql
+!sql_files/.gitkeep
+backup/db_sizes_old_backup.sql
